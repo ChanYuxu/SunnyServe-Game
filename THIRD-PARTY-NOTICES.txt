@@ -1,0 +1,192 @@
+QuickJS Javascript Engine
+
+Copyright (c) 2017-2021 Fabrice Bellard
+Copyright (c) 2017-2021 Charlie Gordon
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL
+THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+The MIT License
+
+Copyright © 2010-2024 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+# Tennis sound effects
+
+All nine game cues are individual excerpts of field or foley recordings. Each source page lists [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/), which allows editing and redistribution, including in a commercial game.
+
+| Local cues | Recording and author | Public audio used |
+| --- | --- | --- |
+| hit1.wav, hit2.wav, hit3.wav, bounce1.wav, bounce2.wav | [Tennis Ball being hit by jacklilley](https://freesound.org/people/jacklilley/sounds/338122/) | [Freesound HQ MP3](https://cdn.freesound.org/previews/338/338122_2527347-hq.mp3) |
+| step1.wav, step2.wav, step3.wav | [Footsteps Running On Concrete Floor Fast Pace.wav by ralph.whitehead](https://freesound.org/people/ralph.whitehead/sounds/565708/) | [Freesound HQ MP3](https://cdn.freesound.org/previews/565/565708_1971023-hq.mp3) |
+| squeak.wav | [basketball shoes.wav by conradts](https://freesound.org/people/conradts/sounds/190558/) | [Freesound HQ MP3](https://cdn.freesound.org/previews/190/190558_2457428-hq.mp3) |
+
+The tennis recording features a professional player. Short, lower-pitched impacts about a third of a second before the racket strikes were selected as bounces. The shoe squeak comes from a wooden floor and is intended as a quiet accent for abrupt changes of direction.
+
+The excerpts were downmixed, resampled as needed, band-limited, faded at both ends and peak-normalized to 0.89. All WAVs use signed 16-bit mono PCM at 48 kHz. No music was added.
+
+| Cue | Start and end in decoded audio (ms) | Output length (ms) |
+| --- | --- | --- |
+| hit1 | 4058–4245 | 187 |
+| hit2 | 7862–8049 | 187 |
+| hit3 | 11744–11931 | 187 |
+| bounce1 | 11393–11483 | 90 |
+| bounce2 | 7553–7643 | 90 |
+| step1 | 4878–5026 | 148 |
+| step2 | 9883–10031 | 148 |
+| step3 | 12023–12171 | 148 |
+| squeak | 21–207 | 186 |
+
+## Coastal ambience
+
+Both field recordings are also CC0 1.0. The loops use 24 kHz stereo 16-bit PCM with an equal-power crossfade at each seam. They play with independent clocks.
+
+* sea.wav uses [Calm ocean waves by SamsterBirdies](https://freesound.org/people/SamsterBirdies/sounds/578524/) recorded on Whidbey Island, Washington. The [HQ source](https://cdn.freesound.org/previews/578/578524_5487341-hq.mp3) was trimmed to 1.5–27.5, 35–45, 46.5–55.5, 73–84 and 96–109 seconds. Each section overlaps by three seconds. Filtering and gentle compression of nearby splashes keep the 54-second loop quiet.
+* birds.wav uses [Spring Birds Raw (New Jersey) by hargissssound](https://freesound.org/people/hargissssound/sounds/345851/). The excerpt from 4 to 44 seconds of the [HQ source](https://cdn.freesound.org/previews/345/345851_387219-hq.mp3) was filtered to reduce background rumble. Its loop is 38.6 seconds long.
+
+# 真人网球动作来源与改编记录
+
+## 3.4 球拍与上肢
+
+The used tennis motion capture dataset was obtained from https://tennisdb.cs.pollub.pl at the Lublin University of Technology.
+
+依据 [3DTennisDS 的使用说明](https://tennisdb.cs.pollub.pl/) 署名。动作采用 Vicon 系统采集，使用了持拍者手腕、肘部、骨盆及球拍上的 7 个标记。[实验与布点方法](https://www.astrj.com/pdf-191264-113756?filename=Tennis+Patterns.pdf) 见论文。学校未参与游戏制作。
+
+| 动作 | 原始文件与拍次 | 估计触球帧 |
+| --- | --- | --- |
+| 正手 | tp1_fhb，s9，左右镜像至右手 | 3145 |
+| 双反 | tp2_bhb，s9 | 2952 |
+| 正手截击 | tp1_fhvb，s7 | 1859 |
+| 反手截击 | tp1_bhvb，s10 | 881 |
+| 正手切球参考，取自向下挥动的截击 | tp1_fhvb，s9 | 509 |
+| 反手切球参考，取自向下挥动的截击 | tp1_bhvb，s6 | 1713 |
+| 正手放短参考，取自低位截击 | tp1_fhvb，s3 | 1089 |
+| 反手放短参考，取自低位截击 | tp1_bhvb，s2 | 987 |
+| 正手高吊参考，取自向上挥动的底线球 | tp3_fhb，s8 | 2803 |
+| 反手高吊参考，取自向上挥动的底线球 | tp2_bhb，s8 | 2651 |
+
+把表中五个 ZIP 放到 .check，运行 python bake-racket.py 即可重新生成 assets/racket-track.js。程序用 NumPy 读取选定的 100 Hz C3D，按拍框两侧标记、拍顶、拍颈和柄尾计算拍轴与拍面法向，按骨盆平移校正握点和手臂。球拍向前挥动速度与拍面朝向用于估计触球帧，运行时再对齐游戏来球。原始 C3D 压缩包不嵌入游戏。下方的 CC BY 4.0 声明只适用于对应的 Figshare 数据。
+
+每帧 27 个分量依次为拍轴、拍面法向、握点、右腕、右肘、左腕、左肘各三项，肩线和骨盆水平转角、肩线倾角、双肩中点相对于骨盆的三维位移。按米及弧度计，乘一万取整。正手与双反依照同一拍的实测时序插值，调整躯干与跑动片段的配合。
+
+最后六行是 3.4 新增的改编参考。切球、放短和高吊使用这些片段内拍框相对触球时刻的转动和位移，再调整拍面、幅度、节奏和收势。被动浮球用正反手底线球的上提段。扣杀取自[巴斯大学的发球记录](SERVE.md)。这些改编均未使用对应球种的独立专项实测。另有[包含切球、放短和高压的研究](https://www.mdpi.com/1424-8220/26/16/5081)，数据须向通讯作者申请，本版未使用。
+
+## 4.4 的碰撞采样
+
+常规击球的渲染与碰撞共用拍柄末端握点、拍轴和拍面。正手、双反沿用 4.3 的 P01 骨骼与 3DTennisDS 拍框联合驱动。截击使用 100 Hz 正反手截击片段，抢反弹缩短截击行程并降低拍头。切球、放短和高吊分别由上表的下挥、低位截击及上提片段改编，单手反拍只用主手驱动。根据肘腕位置和躯干方向估计前臂转动，再按实际触球高度、方向和预定挥速调整轨迹。
+
+发球取自[发球动捕](SERVE.md)的 180 Hz 手部和拍框轨迹。上旋、侧旋发球与扣杀分别调整抛球或触球位置、长轴倾角、挥拍平面与时序。原始发球数据没有独立标注的手指关节，手指握柄、腕部转动与肘部避让由游戏骨架求解。这些改编没有增加独立采集的专项样本。
+
+## 跑动与身体重心
+
+《晴空网球》使用 Julie Emmerson、Laurie Needham、Sean Williams 和 Steffi Colyer 的数据集 [Markerless Motion Capture Data of Tennis Players Derived with Varying System Specifications](https://doi.org/10.6084/m9.figshare.32085123.v1)，Figshare 版本 1，2026 年。[数据许可为 CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，见 [DataCite 许可元数据](https://api.datacite.org/dois/10.6084/m9.figshare.32085123.v1)。作者没有为本游戏背书。
+
+选用 data/P01/drill_01/full_resolution/8cam_200fps_keypoints.trc。原始文件的 CRC32 为 4106782963。版本 1 的 data.zip 中，字节 20144355 至 23935790 为这一条压缩记录，包含 ZIP 局部文件头及校验信息。
+
+游戏采用同一名球员的两段独立派生轨迹，每段约 2.4 秒。双反截取 TRC 第 2457 至 2937 帧，用双腕前挥估计第 2707 帧为触球参考。正手截取第 2880 至 3360 帧，用右腕前挥和躯干转向估计第 3130 帧为触球参考。两段来自同一组连续交替击球，共享一小段换向。原始数据不含球、球拍刚体以及触球标注。采集为多机位无标记人体关键点重建，包含测量噪声。
+
+运行 python bake-backhand.py 文件路径 可从上述 TRC 或压缩记录重新烘焙 assets/backhand-track.js 与 assets/forehand-track.js。需 Python 3.10 以上和 NumPy。转换步骤包括毫米转米、坐标系旋转、髋部中心化、平滑、提取关节弯曲方向、估算脚掌离地高度和手部方向、200 Hz 转为 100 Hz、千分位量化。运行时以比赛时钟对动作进行插值，重定向到两名虚构球员，结合转身、支撑脚锁定、握拍、来球高度和逐拍对齐修正。没有使用原视频、运动员形象或声音。
+
+每个样本有 59 个通道。前 35 项依次为骨盆高、髋转角、肩转角、双肩中心相对骨盆的横向和前后偏移、腕中点与两手间方向（正手分别为右腕和右手方向）、右肘与左肘弯曲方向，以及每脚 9 项数据。脚部按右脚、左脚排列，包含踝横向位置、离地高度、踝前后位置、脚尖水平朝向两分量、俯仰角和膝弯曲方向三分量。最后 24 项为双腕、双肘、双肩相对于髋中点的三维坐标（各组均是先右后左）和双手各自的朝向。位移单位为米，角度为弧度。派生轨迹亦按 CC BY 4.0 提供。
+
+# 发球动捕来源及改编
+
+原始数据由 Gustav Durlind、Uriel Martinez-Hernandez、Tareq Assaf 于 2025 年发布。数据集为 [Dataset for “Exploratory Proof-of-Concept: Predicting the Outcome of Tennis Serves Using Motion Capture and Deep Learning”](https://doi.org/10.15125/BATH-01454)，University of Bath Research Data Archive，版本 1。版权方为 University of Bath。[存档页](https://researchdata.bath.ac.uk/1454/)和本项目派生的发球轨迹使用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 许可。原作者与大学未为本游戏背书。
+
+[研究方法](https://www.mdpi.com/2504-4990/7/4/118)记载，原始采集为平击发球，使用八台 Qualisys 相机以 180 Hz 测量。球拍两侧最宽处和拍头底端各有一个标记。采集者已对缺失点插值和滤波。游戏选用 [Spatio-Temporal Serve Data.zip](https://researchdata.bath.ac.uk/1454/5/Spatio-Temporal%20Serve%20Data.zip) 中的 4D_167.mat，文件 CRC32 为 1571308222。
+
+在项目根目录用 Python、NumPy 和 SciPy 运行 `python bake-serve.py .check/bath-serve.zip` 可重新生成 `assets/serve-track.js`。MAT 文件的 Serves3D 为 75 × 3 × 301 坐标数组，没有逐点标签。依据标记间距、同步运动及身体左右关系识别球拍和人体标记簇，使用从零开始的第 92 至 300 帧。第 268 帧以拍头中心达到最高处且拍面朝前估算为触球参考，原始文件未提供独立的球拍触球事件。
+
+改编时由拍头底端指向两侧标记中点求得拍轴，结合两侧标记的连线恢复拍面，再结合腕手位置拟合游戏握点，减掉骨盆位移，统一场地方向、比例和肩部转角。每帧按万分位量化 13 个分量，依次是握点、拍轴、拍面法向、抛球腕的三维向量和肩转角。位移为米，角度为弧度。
+
+比赛时从抛球动作起连续采样，在玩家提交击球时从当时握拍姿态衔接至蓄力下沉、伸展和随挥，按角色臂长和实际触球位置修正，随后回到游戏的落地还原动作。侧旋与上旋发球使用这段平击发球的改编轨迹和各自的拍面、挥拍方向调整。
+
+3.4 的扣杀复用派生轨迹第 153 到 204 帧（从 0 计）的过顶部分，删去抛球和深度下沉，按高球位置调整拍面和击球高度。原始动作是发球。
+
+
+Sunny Serve / Windows public edition
+Player models: Xia Qing and Lu Chuan
+
+Portraits, expressions, hair and footwear from the original Court-Iris character
+studies for Sunny Serve, with the project's hand-authored meshes, painted
+textures and AI-assisted concept art. Adapted to the game's animation rig.
+Body base, shape targets and skin data: MakeHuman Community / MPFB 2, HM08.
+https://github.com/makehumancommunity/mpfb2/tree/33c2ef9af463d4e3c245026dfb5e27902584102c/src/mpfb/data
+These MakeHuman assets are provided under CC0 1.0 (text below). The game adds
+body proportions, tennis outfits, twist and helper bones, grip shapes and motion.
+Third-party licenses apply to their respective components.
+
+
+# Creative Commons CC0 1.0 Universal
+
+CREATIVE COMMONS CORPORATION IS NOT A LAW FIRM AND DOES NOT PROVIDE LEGAL SERVICES. DISTRIBUTION OF THIS DOCUMENT DOES NOT CREATE AN ATTORNEY-CLIENT RELATIONSHIP. CREATIVE COMMONS PROVIDES THIS INFORMATION ON AN "AS-IS" BASIS. CREATIVE COMMONS MAKES NO WARRANTIES REGARDING THE USE OF THIS DOCUMENT OR THE INFORMATION OR WORKS PROVIDED HEREUNDER, AND DISCLAIMS LIABILITY FOR DAMAGES RESULTING FROM THE USE OF THIS DOCUMENT OR THE INFORMATION OR WORKS PROVIDED HEREUNDER.
+
+### Statement of Purpose
+
+The laws of most jurisdictions throughout the world automatically confer exclusive Copyright and Related Rights (defined below) upon the creator and subsequent owner(s) (each and all, an "owner") of an original work of authorship and/or a database (each, a "Work").
+
+Certain owners wish to permanently relinquish those rights to a Work for the purpose of contributing to a commons of creative, cultural and scientific works ("Commons") that the public can reliably and without fear of later claims of infringement build upon, modify, incorporate in other works, reuse and redistribute as freely as possible in any form whatsoever and for any purposes, including without limitation commercial purposes. These owners may contribute to the Commons to promote the ideal of a free culture and the further production of creative, cultural and scientific works, or to gain reputation or greater distribution for their Work in part through the use and efforts of others.
+
+For these and/or other purposes and motivations, and without any expectation of additional consideration or compensation, the person associating CC0 with a Work (the "Affirmer"), to the extent that he or she is an owner of Copyright and Related Rights in the Work, voluntarily elects to apply CC0 to the Work and publicly distribute the Work under its terms, with knowledge of his or her Copyright and Related Rights in the Work and the meaning and intended legal effect of CC0 on those rights.
+
+1. __Copyright and Related Rights.__ A Work made available under CC0 may be protected by copyright and related or neighboring rights ("Copyright and Related Rights"). Copyright and Related Rights include, but are not limited to, the following:
+
+    i. the right to reproduce, adapt, distribute, perform, display, communicate, and translate a Work;
+
+    ii. moral rights retained by the original author(s) and/or performer(s);
+
+    iii. publicity and privacy rights pertaining to a person's image or likeness depicted in a Work;
+
+    iv. rights protecting against unfair competition in regards to a Work, subject to the limitations in paragraph 4(a), below;
+
+    v. rights protecting the extraction, dissemination, use and reuse of data in a Work;
+
+    vi. database rights (such as those arising under Directive 96/9/EC of the European Parliament and of the Council of 11 March 1996 on the legal protection of databases, and under any national implementation thereof, including any amended or successor version of such directive); and
+
+    vii. other similar, equivalent or corresponding rights throughout the world based on applicable law or treaty, and any national implementations thereof.
+
+2. __Waiver.__ To the greatest extent permitted by, but not in contravention of, applicable law, Affirmer hereby overtly, fully, permanently, irrevocably and unconditionally waives, abandons, and surrenders all of Affirmer's Copyright and Related Rights and associated claims and causes of action, whether now known or unknown (including existing as well as future claims and causes of action), in the Work (i) in all territories worldwide, (ii) for the maximum duration provided by applicable law or treaty (including future time extensions), (iii) in any current or future medium and for any number of copies, and (iv) for any purpose whatsoever, including without limitation commercial, advertising or promotional purposes (the "Waiver"). Affirmer makes the Waiver for the benefit of each member of the public at large and to the detriment of Affirmer's heirs and successors, fully intending that such Waiver shall not be subject to revocation, rescission, cancellation, termination, or any other legal or equitable action to disrupt the quiet enjoyment of the Work by the public as contemplated by Affirmer's express Statement of Purpose.
+
+3. __Public License Fallback.__ Should any part of the Waiver for any reason be judged legally invalid or ineffective under applicable law, then the Waiver shall be preserved to the maximum extent permitted taking into account Affirmer's express Statement of Purpose. In addition, to the extent the Waiver is so judged Affirmer hereby grants to each affected person a royalty-free, non transferable, non sublicensable, non exclusive, irrevocable and unconditional license to exercise Affirmer's Copyright and Related Rights in the Work (i) in all territories worldwide, (ii) for the maximum duration provided by applicable law or treaty (including future time extensions), (iii) in any current or future medium and for any number of copies, and (iv) for any purpose whatsoever, including without limitation commercial, advertising or promotional purposes (the "License"). The License shall be deemed effective as of the date CC0 was applied by Affirmer to the Work. Should any part of the License for any reason be judged legally invalid or ineffective under applicable law, such partial invalidity or ineffectiveness shall not invalidate the remainder of the License, and in such case Affirmer hereby affirms that he or she will not (i) exercise any of his or her remaining Copyright and Related Rights in the Work or (ii) assert any associated claims and causes of action with respect to the Work, in either case contrary to Affirmer's express Statement of Purpose.
+
+4. __Limitations and Disclaimers.__
+
+    a. No trademark or patent rights held by Affirmer are waived, abandoned, surrendered, licensed or otherwise affected by this document.
+
+    b. Affirmer offers the Work as-is and makes no representations or warranties of any kind concerning the Work, express, implied, statutory or otherwise, including without limitation warranties of title, merchantability, fitness for a particular purpose, non infringement, or the absence of latent or other defects, accuracy, or the present or absence of errors, whether or not discoverable, all to the greatest extent permissible under applicable law.
+
+    c. Affirmer disclaims responsibility for clearing rights of other persons that may apply to the Work or any use thereof, including without limitation any person's Copyright and Related Rights in the Work. Further, Affirmer disclaims responsibility for obtaining any necessary consents, permissions or other rights required for any use of the Work.
+
+    d. Affirmer understands and acknowledges that Creative Commons is not a party to this document and has no duty or obligation with respect to this CC0 or use of the Work.
